@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.AssemblyInfo.cs
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\bin\Debug\net10.0\StackDemo.exe
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\bin\Debug\net10.0\StackDemo.deps.json
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\bin\Debug\net10.0\StackDemo.runtimeconfig.json
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\bin\Debug\net10.0\StackDemo.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\bin\Debug\net10.0\StackDemo.pdb
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\refint\StackDemo.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.pdb
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\StackDemo.genruntimeconfig.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\StackDemo\obj\Debug\net10.0\ref\StackDemo.dll

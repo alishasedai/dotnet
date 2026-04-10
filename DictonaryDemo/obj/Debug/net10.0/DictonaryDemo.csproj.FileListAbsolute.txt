@@ -1,0 +1,4 @@
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\DictonaryDemo\obj\Debug\net10.0\DictonaryDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\DictonaryDemo\obj\Debug\net10.0\DictonaryDemo.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\DictonaryDemo\obj\Debug\net10.0\DictonaryDemo.AssemblyInfo.cs
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\DictonaryDemo\obj\Debug\net10.0\DictonaryDemo.csproj.CoreCompileInputs.cache

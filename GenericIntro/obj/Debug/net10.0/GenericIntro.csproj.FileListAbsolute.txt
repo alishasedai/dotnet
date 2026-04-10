@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\bin\Debug\net10.0\GenericIntro.exe
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\bin\Debug\net10.0\GenericIntro.deps.json
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\bin\Debug\net10.0\GenericIntro.runtimeconfig.json
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\bin\Debug\net10.0\GenericIntro.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\bin\Debug\net10.0\GenericIntro.pdb
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.AssemblyInfo.cs
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\refint\GenericIntro.dll
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.pdb
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\GenericIntro.genruntimeconfig.cache
+C:\Users\Asus\Desktop\5th Sem Subject\dotnet\GenericIntro\obj\Debug\net10.0\ref\GenericIntro.dll
